@@ -12,8 +12,20 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```
+a=int(input())
+b=int(input())
+def result(a,b):
+    c=a%b
+    print(c)
+result(a,b)
+
+```
 
 ## Output
 
+<img width="186" height="77" alt="image" src="https://github.com/user-attachments/assets/5b091bd7-8975-44a0-aef9-e4f6f6d3e944" />
+
+
 ## Result
+thus the excepted output is executed successfully.
