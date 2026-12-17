@@ -10,8 +10,19 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-Add Code Here
+
+```
+a=16
+b=bin(a)
+print(b)
+
+```
+
 
 ## Output
 
+<img width="815" height="37" alt="image" src="https://github.com/user-attachments/assets/9e7ffe99-f5db-4f88-bc1f-9a3a09c1622c" />
+
+
 ## Result
+thus the excepted output is executed successfully 
